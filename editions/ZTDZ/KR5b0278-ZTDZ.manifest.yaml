@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0278/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0278/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玄珠歌
+  date: '2015-08-29 00:15:37.924284'
+  source:
+    repository: kanripo
+    path: KR5b0278
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0278_000-ZTDZ.yaml, hash: 'sha256:7db8f3b11950c316a0c85719c9a01cfb8ea7aa8116f9bcce6afb67fd08bf803a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0278_000-ZTDZ.markers.yaml, hash: 'sha256:f6bb538e5c1cf8de051b0c2f4635f707d106bc5b2073799b510159dbdd4f0918'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0278_SJB_000-100679a
+    span:
+    - body
+    - 0
+    - 859
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:8228df9f24e54dad1991c0f2f7411b35806306443ed94d968abb170708d3aaa1

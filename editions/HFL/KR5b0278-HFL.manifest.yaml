@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0278/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5b0278/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玄珠歌
+  date: '2015-08-29 00:15:37.924284'
+  source:
+    repository: kanripo
+    path: KR5b0278
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0278_000-HFL.yaml, hash: 'sha256:9ad886628a3fe44abb62d71f6b2039aa6c9394d56ca15db6734a0ab09c55e7a6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0278_000-HFL.markers.yaml, hash: 'sha256:dd8dbf3261031d8dbc7e9f2ac387787665837cd41a729151318ef7f8d5b7b267'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0278_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 859
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:2833859c0a20fa469ccb17e2e3a344fda0f7b1ceab1bb9cacc05c83c7687cdd8
